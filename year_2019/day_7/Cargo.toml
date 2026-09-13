@@ -1,0 +1,9 @@
+[package]
+name = "day_7"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+intcode = { version = "0.1.0", path = "../intcode" }
+itertools = "0.15.0"
+tokio = "1.53.1"
