@@ -6,3 +6,4 @@ year_*/day_*/target/*
 year_*/day_*/Cargo.lock
 year_*/target/*
 year_*/Cargo.lock
+build/*
