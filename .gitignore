@@ -1,6 +1,10 @@
 *.pyc
 *.json
 *.txt
+build/*
 year_*/day_*/day*
 year_*/day_*/target/*
 year_*/day_*/Cargo.lock
+year_*/Cargo.lock
+year_2019/target/*
+year_2026/target/*

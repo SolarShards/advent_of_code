@@ -5,4 +5,4 @@
 **Languages**
 - Python 3.12+ (no external dependencies).
 - C++ 23
-- Rust 1.97.1
+- Rust 1.100.0
